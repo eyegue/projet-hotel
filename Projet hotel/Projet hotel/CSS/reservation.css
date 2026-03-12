@@ -1,0 +1,86 @@
+/* Mise en forme de base */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Style pour le header */
+header {
+    background-color: #000;
+    color: #f1c40f; /* Doré */
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Mise en forme du contenu principal */
+main {
+    padding: 40px;
+    text-align: center;
+}
+
+/* Titre principal */
+h2 {
+    color: #000;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Paragraphe introductif */
+p {
+    color: #555;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+/* Liste des liens */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    margin: 15px 0;
+}
+
+ul li a {
+    text-decoration: none;
+    font-size: 20px;
+    color: #000;
+    background-color: #f1c40f; /* Doré */
+    padding: 12px 20px;
+    border-radius: 5px;
+    display: inline-block;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+ul li a:hover {
+    background-color: #d4af37; /* Doré plus foncé */
+    color: #fff;
+}
+
+
+
+/* Media query pour rendre le design réactif */
+@media (max-width: 768px) {
+    main {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    ul li a {
+        font-size: 18px;
+        padding: 10px 15px;
+    }
+}

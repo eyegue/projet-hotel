@@ -1,0 +1,127 @@
+/* Style général */
+body {
+    font-family: 'Arial', sans-serif; /* Police de caractère */
+    margin: 0; /* Suppression de la marge par défaut */
+    padding: 0; /* Suppression du padding par défaut */
+    color: #d4af37; /* Couleur du texte doré */
+    background-color: #ffffff; /* Fond blanc */
+    display: flex; /* Utilisation de flexbox pour la mise en page */
+    flex-direction: column; /* Organisation en colonne */
+    align-items: center; /* Centrage horizontal des éléments */
+}
+
+/* En-tête */
+header {
+    color: #d4af37; /* Couleur dorée pour le texte */
+    text-align: center; /* Alignement du texte au centre */
+    padding: 20px 10px; /* Espacement autour du texte */
+    margin-bottom: 30px; /* Espace sous l'en-tête */
+    border-bottom: 3px solid #d4af37; /* Bordure dorée en bas */
+    font-family: fangsong; /* Police de caractère spécifique */
+    animation: fadeIn 2s ease-in-out, slideIn 1.5s ease-out; /* Animations d'apparition et de glissement */
+}
+
+/* Titre dans l'en-tête */
+header h1 {
+    font-size: 2.5rem; /* Taille de la police */
+    margin: 0; /* Suppression des marges par défaut */
+    text-transform: uppercase; /* Mise en majuscule */
+    letter-spacing: 2px; /* Espacement entre les lettres */
+}
+
+/* Paragraphe sous le titre */
+header p {
+    font-size: 1.2rem; /* Taille de la police du paragraphe */
+    margin-top: 10px; /* Espacement au-dessus du paragraphe */
+    color: black; /* Couleur noire du texte */
+    animation: fadeIn 2.5s ease-in-out; /* Animation d'apparition */
+}
+
+/* Conteneur du formulaire */
+.form-container {
+    padding: 30px; /* Espacement à l'intérieur du conteneur */
+    border-radius: 10px; /* Bords arrondis */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Ombre portée */
+    width: 100%; /* Largeur maximale de 100% */
+    max-width: 400px; /* Largeur maximale de 400px */
+}
+
+/* Labels des champs de formulaire */
+form label {
+    display: block; /* Affichage en bloc */
+    font-size: 1rem; /* Taille de la police des labels */
+    margin-bottom: 5px; /* Espacement sous chaque label */
+    color: #d4af37; /* Couleur dorée */
+}
+
+/* Champs d'entrée du formulaire */
+form input,
+form select {
+    width: 100%; /* Largeur à 100% du conteneur */
+    padding: 10px; /* Espacement à l'intérieur des champs */
+    margin-bottom: 20px; /* Espacement sous chaque champ */
+    border: 1px solid #d4af37; /* Bordure dorée */
+    border-radius: 5px; /* Bords légèrement arrondis */
+    background-color: #f8f8f8; /* Fond gris clair */
+    color: black; /* Couleur du texte en noir */
+}
+
+/* Bouton de soumission */
+form input[type="submit"] {
+    background-color: #d4af37; /* Fond doré */
+    color: white; /* Texte en blanc */
+    font-size: 1.1rem; /* Taille de la police */
+    font-weight: bold; /* Texte en gras */
+    padding: 12px 20px; /* Espacement à l'intérieur du bouton */
+    border: none; /* Suppression de la bordure par défaut */
+    border-radius: 5px; /* Bords arrondis */
+    cursor: pointer; /* Curseur de type "pointer" pour indiquer que c'est cliquable */
+    transition: opacity 0.3s ease, transform 0.2s ease; /* Transition lors du survol */
+}
+
+/* Effets au survol du bouton */
+form input[type="submit"]:hover {
+    opacity: 0.8; /* Réduction de l'opacité lors du survol */
+    transform: scale(1.05); /* Légère augmentation de la taille du bouton */
+}
+
+/* Effets généraux de focus */
+form input:focus,
+form select:focus {
+    outline: none; /* Suppression de la bordure de focus par défaut */
+    border-color: #f1c40f; /* Bordure dorée plus claire au focus */
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0; /* Début de l'animation avec opacité à 0 */
+    }
+    to {
+        opacity: 1; /* Fin de l'animation avec opacité à 1 */
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateY(-20px); /* Début de l'animation avec déplacement vers le haut */
+    }
+    to {
+        transform: translateY(0); /* Fin de l'animation avec position normale */
+    }
+}
+
+/* Responsive pour les écrans plus petits */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem; /* Réduction de la taille du titre sur petits écrans */
+    }
+
+    header p {
+        font-size: 1rem; /* Réduction de la taille du texte du paragraphe */
+    }
+
+    .form-container {
+        padding: 20px; /* Réduction de l'espacement intérieur sur petits écrans */
+    }
+}
